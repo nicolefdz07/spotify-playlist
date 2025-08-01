@@ -1,0 +1,15 @@
+.Box{
+ flex: 1;
+  min-width: 300px;
+  background: linear-gradient(135deg, rgba(210, 223, 255, 1),rgba(232, 211, 243, 1) 100%);
+  color: rgba(66, 118, 176, 1);
+  border-radius: 3rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  min-height: 500px;
+  max-height: 800px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  
+}

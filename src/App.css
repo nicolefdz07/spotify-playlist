@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+  
+}
+
+
+body{
+  background-color: rgba(231, 253, 255, 1);
+  background-size: cover;         
+  background-position: center;     
+  background-repeat: no-repeat;    
+  min-height: 100vh; 
+  font-family: 'Poppins', sans-serif;
+}
